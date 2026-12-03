@@ -7,15 +7,15 @@
 </div>
 
 <!-- WEATHER:START -->
-> 🌤️ Weather unavailable today.
+> 🌤️ **Kuala Lumpur weather on 2026-12-03:** Patchy rain nearby, 24°C, humidity 94%
 <!-- WEATHER:END -->
 
 <!-- QUOTE:START -->
-> 💬 *"Absurdity is the ecstasy of intellectualism."* — **Criss Jami**
+> 💬 *"The greatest value of a picture is when it forces us to notice what we never expected to see."* — **John Tukey**
 <!-- QUOTE:END -->
 
 <!-- STATS:START -->
-<!-- Last updated: Wed, 02 Dec 2026 19:52:49 GMT -->
+<!-- Last updated: Thu, 03 Dec 2026 23:28:03 GMT -->
 ![GitHub Stats](https://github-readme-stats-ten-gray-29.vercel.app/api?username=bienefc&show_icons=true&theme=dark&hide_border=true&include_all_commits=true&count_private=true)&nbsp;&nbsp;&nbsp;![Top Langs](https://github-readme-stats-ten-gray-29.vercel.app/api/top-langs/?username=bienefc&layout=compact&theme=dark&hide_border=true)
 <!-- STATS:END -->
 
