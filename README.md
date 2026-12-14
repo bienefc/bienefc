@@ -7,15 +7,15 @@
 </div>
 
 <!-- WEATHER:START -->
-> 🌤️ **Kuala Lumpur weather on 2026-12-13:** Patchy rain nearby, 27°C, humidity 82%
+> 🌤️ **Kuala Lumpur weather on 2026-12-14:** Patchy rain nearby, 25°C, humidity 91%
 <!-- WEATHER:END -->
 
 <!-- QUOTE:START -->
-> 💬 *"To become what you are not, behave as you do not."* — **T.S. Eliot**
+> 💬 *"Code is like humor. When you have to explain it, it's bad."* — Cory House
 <!-- QUOTE:END -->
 
 <!-- STATS:START -->
-<!-- Last updated: Sun, 13 Dec 2026 11:25:57 GMT -->
+<!-- Last updated: Mon, 14 Dec 2026 12:10:28 GMT -->
 ![GitHub Stats](https://github-readme-stats-ten-gray-29.vercel.app/api?username=bienefc&show_icons=true&theme=dark&hide_border=true&include_all_commits=true&count_private=true)&nbsp;&nbsp;&nbsp;![Top Langs](https://github-readme-stats-ten-gray-29.vercel.app/api/top-langs/?username=bienefc&layout=compact&theme=dark&hide_border=true)
 <!-- STATS:END -->
 
