@@ -7,15 +7,15 @@
 </div>
 
 <!-- WEATHER:START -->
-> 🌤️ **Kuala Lumpur weather on 2026-12-24:** Light rain shower, 30°C, humidity 71%
+> 🌤️ **Kuala Lumpur weather on 2026-12-25:** Patchy rain nearby, 30°C, humidity 64%
 <!-- WEATHER:END -->
 
 <!-- QUOTE:START -->
-> 💬 *"In a world of change, the learners shall inherit the earth, while the learned shall find themselves perfectly suited for a world that no longer exists."* — **Eric Hoffer**
+> 💬 *"Change is hardest at the beginning, messiest in the middle and best at the end."* — **Robin Sharma**
 <!-- QUOTE:END -->
 
 <!-- STATS:START -->
-<!-- Last updated: Thu, 24 Dec 2026 04:42:31 GMT -->
+<!-- Last updated: Fri, 25 Dec 2026 04:25:08 GMT -->
 ![GitHub Stats](https://github-readme-stats-ten-gray-29.vercel.app/api?username=bienefc&show_icons=true&theme=dark&hide_border=true&include_all_commits=true&count_private=true)&nbsp;&nbsp;&nbsp;![Top Langs](https://github-readme-stats-ten-gray-29.vercel.app/api/top-langs/?username=bienefc&layout=compact&theme=dark&hide_border=true)
 <!-- STATS:END -->
 
